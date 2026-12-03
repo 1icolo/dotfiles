@@ -24,6 +24,7 @@
       "zed"
       "discord"
       "font-ioskeley-mono"
+      "terminal-browser"
     ];
   };
 
