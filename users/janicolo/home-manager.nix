@@ -492,7 +492,6 @@ in {
       unrar
       dos2unix
       glow
-      grok-cli
       sqlitebrowser
       ripgrep
       fd
@@ -504,6 +503,7 @@ in {
       kubectl
       git-lfs
       unstable.opencode
+      unstable.grok-build
       fastfetch
       glow
       bat
@@ -514,7 +514,6 @@ in {
       unstable.typst
       unstable.pi-coding-agent
       zk
-      grok-cli
     ]
     ++ lib.optionals isDarwin [
       # Darwin-specific
