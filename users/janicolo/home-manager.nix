@@ -473,7 +473,6 @@ in {
 
   home.packages = with pkgs;
     [
-      ioskeley-mono.normal
       nix-diff
       awscli2
       bun
@@ -514,6 +513,7 @@ in {
       unstable.typst
       unstable.pi-coding-agent
       zk
+      leaf-markdown-viewer
     ]
     ++ lib.optionals isDarwin [
       # Darwin-specific
