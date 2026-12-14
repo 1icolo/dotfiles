@@ -524,6 +524,7 @@ in {
       unstable.typst
       unstable.pi-coding-agent
       zk
+      leaf-markdown-viewer
     ]
     ++ lib.optionals isDarwin [
       # Darwin-specific
