@@ -103,6 +103,14 @@ in {
       notebook.dir = "${notesDir}/notes";
       note = {
         filename = "{{format-date now '%Y-%m-%d'}}-{{slug title}}";
+        default-title = "Untitled";
+        template = "~/.config/zk/templates/default.md";
+      };
+      extra = {
+        type = "note";
+      };
+      alias = {
+        note = "zk new --extra timestamp=\"$(date -Iseconds)\" $@";
       };
       format.markdown.hashtags = true;
       format.markdown.frontmatter = {
@@ -437,6 +445,7 @@ in {
     enable = true;
     shellAliases = lib.optionalAttrs isWSL {
       xdg-open = "wsl-open";
+      rex = "rex.com";
     };
     initContent = ''
       if [ -e '/nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh' ]; then
@@ -463,6 +472,8 @@ in {
   xdg.configFile."nvim/lua/lsp.lua".source = ./nvim/lua/lsp.lua;
   xdg.configFile."nvim/lua/notes.lua".source = ./nvim/lua/notes.lua;
 
+  xdg.configFile."zk/templates/default.md".source = ./zk/templates/default.md;
+
   xdg.configFile."ghostty/config".source = ./ghostty/config.ghostty;
   xdg.configFile."ghostty/shaders/cursor_lightning.glsl".source =
     ./ghostty/shaders/cursor_lightning.glsl;
@@ -473,7 +484,6 @@ in {
 
   home.packages = with pkgs;
     [
-      ioskeley-mono.normal
       nix-diff
       awscli2
       bun
