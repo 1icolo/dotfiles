@@ -514,6 +514,7 @@ in {
       unstable.pi-coding-agent
       zk
       leaf-markdown-viewer
+      laravel
     ]
     ++ lib.optionals isDarwin [
       # Darwin-specific
