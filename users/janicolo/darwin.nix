@@ -8,7 +8,9 @@
 }: {
   homebrew = {
     enable = true;
-    casks = [];
+    casks = [
+      "rex-app"
+    ];
     brews = [
       "graiz/tap/kittybrowser"
     ];
