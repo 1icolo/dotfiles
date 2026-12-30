@@ -110,6 +110,7 @@ in {
         type = "note";
       };
       alias = {
+        new = "zk new --extra timestamp=\"$(date -Iseconds)\" $@";
         note = "zk new --extra timestamp=\"$(date -Iseconds)\" $@";
       };
       format.markdown.hashtags = true;
@@ -426,9 +427,14 @@ in {
 
   programs.git = {
     enable = true;
-    settings.user = {
-      name = "nicolo";
-      email = "git.noreply.ultimate450@passmail.com";
+    settings = {
+      user = {
+        name = "nicolo";
+        email = "git.noreply.ultimate450@passmail.com";
+      };
+      push = {
+        autoSetupRemote = true;
+      };
     };
   };
 
@@ -512,8 +518,8 @@ in {
       k9s
       kubectl
       git-lfs
-      unstable.opencode
-      unstable.grok-build
+      # unstable.opencode
+      # unstable.grok-build
       fastfetch
       glow
       bat
@@ -525,7 +531,7 @@ in {
       unstable.pi-coding-agent
       zk
       leaf-markdown-viewer
-      unstable.laravel
+      #unstable.laravel
     ]
     ++ lib.optionals isDarwin [
       # Darwin-specific
