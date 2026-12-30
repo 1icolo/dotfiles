@@ -21,6 +21,7 @@
       "ipatool"
     ];
     casks = [
+      "omniwm"
       "zed"
       "discord"
       "font-ioskeley-mono"
